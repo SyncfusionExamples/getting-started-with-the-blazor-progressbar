@@ -24,9 +24,9 @@ This sample demonstrates the Syncfusion [Blazor ProgressBar](https://www.syncfus
 **Visual Studio 2026**
 
 1. Clone or download this repository.
-2. Open the `GettingStarted.sln` solution file.
+2. Open the `GettingStarted.csproj` project file.
 3. Restore NuGet packages.
-4. Build the solution.
+4. Build the project.
 5. Run the application using **Ctrl+F5**.
 
 **Visual Studio Code**
