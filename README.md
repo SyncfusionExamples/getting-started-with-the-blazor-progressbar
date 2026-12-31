@@ -50,7 +50,6 @@ dotnet run
 
 ## Project Structure
 
-- `GettingStarted.sln` — Visual Studio solution file containing the standalone Blazor WebAssembly project.
 - `GettingStarted.csproj` — Standalone Blazor WebAssembly project.
 - `Pages/Home.razor` — Contains the `SfProgressBar` component demonstration and ProgressBar configuration.
 
