@@ -16,17 +16,17 @@ This sample demonstrates the Syncfusion [Blazor ProgressBar](https://www.syncfus
 
 ## Prerequisites
 
-- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
-- [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) compatible with the project's target framework
+- [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+- [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/), or [Visual Studio Code](https://code.visualstudio.com/) with the C# Dev Kit extension
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio 2026**
 
 1. Clone or download this repository.
-2. Open the `GettingStarted.sln` solution file.
+2. Open the `GettingStarted.csproj` project file.
 3. Restore NuGet packages.
-4. Build the solution.
+4. Build the project.
 5. Run the application using **Ctrl+F5**.
 
 **Visual Studio Code**
@@ -34,12 +34,6 @@ This sample demonstrates the Syncfusion [Blazor ProgressBar](https://www.syncfus
 1. Clone the repository.
 2. Open the repository folder in Visual Studio Code.
 3. Open the integrated terminal.
-3. Navigate to the `Server` project directory:
-
-```bash
-cd Server 
-```
-
 4. Restore project dependencies:
 
 ```bash
@@ -56,15 +50,8 @@ dotnet run
 
 ## Project Structure
 
-- `GettingStarted.sln` — Visual Studio solution file containing the sample projects.
-
-- `Client/` — Contains the Blazor WebAssembly client application.
-
-- `Client/Pages/Index.razor` — Contains the `SfProgressBar` component demonstration and ProgressBar configuration.
-  
-- `Server/` — Hosts and serves the Blazor WebAssembly application.
-
-- `Shared/` — Contains shared models and resources used by both the Client and Server projects.
+- `GettingStarted.csproj` — Standalone Blazor WebAssembly project.
+- `Pages/Home.razor` — Contains the `SfProgressBar` component demonstration and ProgressBar configuration.
 
 ## Support and Feedback
 
